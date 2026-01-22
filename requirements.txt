@@ -1,0 +1,8 @@
+transformers
+accelerate
+rapidfuzz
+easyocr
+opencv-python-headless
+pdf2image
+pillow
+qwen-vl-utils

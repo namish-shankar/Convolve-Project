@@ -1,0 +1,20 @@
+{
+  "doc_id": "172966285_1_pg11",
+  "fields": {
+    "dealer_name": "NATIONAL TRACTOR SALES",
+    "model_name": "MF - 1035 DI",
+    "horse_power": 41,
+    "asset_cost": 797965,
+    "signature": {
+      "present": true,
+      "bbox": [581, 335, 715, 370]
+    },
+    "stamp": {
+      "present": false,
+      "bbox": [581, 335, 715, 370]
+    }
+  },
+  "confidence": 1.0,
+  "processing_time_sec": 25.07,
+  "cost_estimate_usd": 0.00279
+}
